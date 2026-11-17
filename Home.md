@@ -1,4 +1,5 @@
 ![OpenABL logo](https://raw.githubusercontent.com/OpenHandheldCollective/OpenABL/main/Docs/logo-light.png)
+
 **OpenABL** is a graphical boot menu and a standard Linux boot for Qualcomm handhelds, built into Qualcomm's Android bootloader (ABL).
 
 It is Qualcomm's own ABL with with a custom menu program. The ABL carries the menu program in its firmware volume and starts it instead of its usual fastboot menu, so Android keeps booting exactly as before while Linux gets a proper UEFI boot: Boot Loader Specification entries, unified kernel images, extlinux.conf, GRUB or systemd-boot, from internal storage, the SD card or a USB drive.
