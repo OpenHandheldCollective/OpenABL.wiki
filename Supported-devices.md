@@ -23,11 +23,7 @@ The images are test-signed (with qtestsign), so the device's XBL must accept
 a test-signed ABL. The handhelds below do; a phone with secure boot enabled
 will not.
 
-## Devices with specific support
-
-These devices have device-specific handling in OpenABL (display hand-over
-lines, panel rotation or both). Other devices on a supported chipset may
-work too.
+## Devices
 
 | Device | Chipset |
 |---|---|
